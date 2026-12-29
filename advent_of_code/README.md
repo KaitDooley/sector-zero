@@ -2,6 +2,7 @@
 ## Currently Included
 * 2024 (Only 1 challenge)
 * 2025 (In Progress)
+* 2026 (In Progress)
 
 ## Challenges can be found at
 https://adventofcode.com/
